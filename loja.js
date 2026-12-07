@@ -1,5 +1,5 @@
 const $ = (selector) => document.querySelector(selector);
-const labels = {garrafa:"Garrafa térmica GO PETS",bolsa:"Ecobag passeadora GO PETS",caneca:"Caneca GO PETS",bandana:"Bandana GO PETS",pote:"Pote pet GO PETS",coleira:"Coleira e guia GO PETS",brinquedo:"Brinquedo de corda GO PETS",tapete:"Tapete de alimentação GO PETS","porta-petiscos":"Porta-petiscos GO PETS",tag:"Plaquinha GO PETS",camiseta:"Camiseta GO PETS",bone:"Boné GO PETS"};
+const labels = {garrafa:"Garrafa térmica GO PETS",bolsa:"Ecobag passeadora GO PETS",caneca:"Caneca GO PETS",bandana:"Bandana GO PETS",pote:"Pote pet GO PETS",coleira:"Coleira e guia GO PETS",brinquedo:"Brinquedo de corda GO PETS",tapete:"Tapete de alimentação GO PETS","porta-petiscos":"Porta-petiscos GO PETS",tag:"Plaquinha GO PETS",camiseta:"Camiseta GO PETS",bone:"Boné GO PETS","duo-camiseta":"Camiseta Duo Travesso","gato-cosmico":"Moletom Gato Cósmico","adesivos-turma":"Kit de adesivos Turma Travessa","capinha-gato":"Capinha Gato Sorridente","ecobag-duo":"Ecobag Clube Travesso","bandana-travessura":"Bandana Pet Modo Travessura","pins-bigodes":"Pins metálicos Patas & Bigodes","poster-orbita":"Pôster Gatos Fora de Órbita","chaveiros-duo":"Chaveiro pelúcia Duo Bagunceiro"};
 const storageKey="go-pets-lista-interesse-v1";
 function restoreChosen(){try{const saved=JSON.parse(localStorage.getItem(storageKey)||"{}");return new Map(Object.entries(saved).filter(([id,q])=>Object.hasOwn(labels,id)&&Number.isInteger(q)&&q>0));}catch{return new Map();}}
 const chosen = restoreChosen();
@@ -23,6 +23,7 @@ mobileMenu.querySelectorAll("a").forEach(link=>link.addEventListener("click",clo
 render();
 
 const products=[...document.querySelectorAll(".store-product")];
+const dropCollection=$("#colecao-travessa");
 const searchInput=$("#catalog-search"), resultCount=$("#catalog-result-count"), emptyState=$("#catalog-empty"), filterButtons=[...document.querySelectorAll("[data-filter]")];
 let activeFilter="todos";
 const normalizeText=value=>value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("pt-BR");
@@ -36,6 +37,7 @@ function filterCatalog(){
     card.hidden=!show;
     if(show)visible+=1;
   });
+  if(dropCollection)dropCollection.hidden=!products.some(card=>dropCollection.contains(card)&&!card.hidden);
   resultCount.textContent=`${visible} ${visible===1?"ideia encontrada":"ideias encontradas"}`;
   emptyState.hidden=visible!==0;
 }
