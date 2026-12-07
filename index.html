@@ -115,16 +115,33 @@
           <button class="pet-tab" type="button" data-pet="cat" aria-pressed="false">Gatos</button>
         </div>
       </div>
-      <div class="category-stage reveal">
+      <div class="category-stage">
         <div class="category-intro">
-          <span class="category-kicker">PARA ELES</span>
+          <div class="world-stamp" aria-hidden="true"><span>UM PET</span><b>01</b><span>UM UNIVERSO</span></div>
+          <span class="category-kicker" data-category-kicker>GUIA DE PERSONALIDADE · CÃES</span>
           <h3 data-pet-title>Energia de sobra<br>e patas em movimento.</h3>
           <p data-pet-copy>Ideias para os curiosos que transformam até uma volta no quarteirão em aventura.</p>
+          <span class="world-note">Escolha um jeito de explorar</span>
         </div>
         <div class="category-cards" aria-live="polite">
-          <article class="category-card yellow reveal"><span class="category-art art-snack" data-art-one aria-hidden="true"><i></i><i></i><i></i></span><small>Uma boa descoberta</small><strong data-label-one>Petiscos</strong></article>
-          <article class="category-card white reveal"><span class="category-art art-play" data-art-two aria-hidden="true"><i></i><i></i><i></i></span><small>Movimento com alegria</small><strong data-label-two>Brincadeiras</strong></article>
-          <article class="category-card orange reveal"><span class="category-art art-walk" data-art-three aria-hidden="true"><i></i><i></i><i></i></span><small>Novos caminhos</small><strong data-label-three>Passeios</strong></article>
+          <article class="category-card yellow" data-category-card="one">
+            <span class="category-card-number">01 <i></i></span>
+            <span class="category-art" data-art-one aria-hidden="true"></span>
+            <div class="category-card-copy"><small data-kicker-one>UMA BOA DESCOBERTA</small><strong data-label-one>Petiscos</strong><span data-description-one>Pequenos sabores, grandes momentos.</span></div>
+            <span class="category-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="category-card white" data-category-card="two">
+            <span class="category-card-number">02 <i></i></span>
+            <span class="category-art" data-art-two aria-hidden="true"></span>
+            <div class="category-card-copy"><small data-kicker-two>MOVIMENTO COM ALEGRIA</small><strong data-label-two>Brincadeiras</strong><span data-description-two>Mais curiosidade em cada instante.</span></div>
+            <span class="category-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="category-card orange" data-category-card="three">
+            <span class="category-card-number">03 <i></i></span>
+            <span class="category-art" data-art-three aria-hidden="true"></span>
+            <div class="category-card-copy"><small data-kicker-three>NOVOS CAMINHOS</small><strong data-label-three>Passeios</strong><span data-description-three>O mundo fica melhor lado a lado.</span></div>
+            <span class="category-arrow" aria-hidden="true">↗</span>
+          </article>
         </div>
       </div>
     </section>
