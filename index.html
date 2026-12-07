@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#4B0D6B">
+  <meta name="theme-color" content="#5A2D91">
   <meta name="description" content="Banho, orientação e acessórios GO PETS em um espaço criado para cães, gatos e quem cuida deles.">
   <title>GO PETS — Petshop</title>
   <link rel="icon" href="assets/go-pets-selo.webp?v=20261207">
@@ -18,7 +18,7 @@
         <img src="assets/go-pets-selo.webp?v=20261207" alt="GO PETS Petshop" width="88" height="88">
       </a>
       <nav class="desktop-nav" aria-label="Navegação principal">
-        <a href="#lojinha">Lojinha</a>
+        <a href="loja.html">Loja GO PETS</a>
         <a href="#servicos">Serviços</a>
         <a href="#universo">Para seu pet</a>
         <a href="#experiencia">Nossa essência</a>
@@ -30,7 +30,7 @@
       </button>
     </div>
     <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-      <a href="#lojinha">Lojinha</a>
+      <a href="loja.html">Loja GO PETS</a>
       <a href="#servicos">Serviços</a>
       <a href="#universo">Universo pet</a>
       <a href="#experiencia">Nossa essência</a>
@@ -74,83 +74,6 @@
       </div>
     </section>
 
-    <section class="shop section" id="lojinha" aria-labelledby="shop-title">
-      <div class="shop-feature reveal">
-        <div class="shop-feature-copy">
-          <p class="eyebrow light"><span></span> GO PETS GOODS · SÉRIE DE ESTREIA</p>
-          <h2 id="shop-title">Leve um pedaço<br>da nossa alegria.</h2>
-          <p>Acessórios para quem ama pets, criados para entrar na rotina sem perder a identidade GO PETS.</p>
-          <div class="shop-pills"><span>Para a rotina humana</span><span>Para as quatro patas</span></div>
-          <a class="button button-light" href="#shop-catalog">Ver a seleção</a>
-        </div>
-        <div class="shop-feature-image">
-          <img src="assets/colecao-go-pets.webp?v=20261207" alt="Coleção GO PETS com bolsa, garrafa, boné e acessórios em roxo e laranja ao lado de um cachorro e um gato" width="1000" height="1000" fetchpriority="high">
-          <span class="feature-image-note">CUIDADO COM PERSONALIDADE</span>
-        </div>
-        <span class="shop-orbit" aria-hidden="true"></span>
-      </div>
-
-      <div class="shop-catalog" id="shop-catalog">
-        <div class="shop-catalog-heading reveal">
-          <div><p class="eyebrow purple"><span></span> Peças da casa</p><h3>Coisas boas<br>para levar.</h3></div>
-          <button class="shop-bag-button" id="shop-bag-open" type="button" aria-haspopup="dialog" aria-controls="shop-bag-dialog">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
-            <span>Sacola</span><b id="shop-bag-count" aria-live="polite">0</b>
-          </button>
-        </div>
-        <div class="shop-filters reveal" role="group" aria-label="Filtrar produtos da lojinha">
-          <button class="shop-filter active" type="button" data-shop-filter="all" aria-pressed="true">Tudo</button>
-          <button class="shop-filter" type="button" data-shop-filter="people" aria-pressed="false">Para você</button>
-          <button class="shop-filter" type="button" data-shop-filter="pets" aria-pressed="false">Para seu pet</button>
-          <p>Um detalhe novo para cada rotina, passeio e momento de pausa.</p>
-        </div>
-        <div class="shop-grid" id="shop-grid" aria-live="polite">
-          <article class="product-card reveal" data-shop-audience="people" data-product-id="garrafa">
-            <div class="product-stage stage-bottle" aria-hidden="true"><span class="product-edition">GO / 01</span><div class="bottle-art"><i class="bottle-cap"></i><i class="bottle-neck"></i><i class="bottle-body"><b>GO</b><strong>PETS</strong><small>PETSHOP</small><em></em></i></div><span class="stage-caption">HIDRATAÇÃO EM MOVIMENTO</span></div>
-            <div class="product-info"><span class="product-type">PARA VOCÊ · 500 ML</span><h4>Garrafa GO PETS</h4><p>Uma pausa para água no meio de um caminho cheio de cheiros novos.</p><div class="product-bottom"><span>Consulte as opções</span><button type="button" class="product-add" data-add-product="garrafa" aria-label="Quero a garrafa GO PETS">Quero a garrafa <b aria-hidden="true">+</b></button></div></div>
-          </article>
-          <article class="product-card reveal" data-shop-audience="people" data-product-id="bolsa">
-            <div class="product-stage stage-tote" aria-hidden="true"><span class="product-edition">LEVE COM VOCÊ</span><div class="tote-art"><i class="tote-handle"></i><i class="tote-body"><b>GO</b><strong>PETS</strong><small>COISAS BOAS PARA LEVAR</small><em></em></i></div><span class="stage-caption">BOLSA DE PASSEIO</span></div>
-            <div class="product-info"><span class="product-type">PARA VOCÊ · ECO</span><h4>Bolsa passeadora</h4><p>Um lugar para os essenciais que sempre acabam indo junto.</p><div class="product-bottom"><span>Veja as cores disponíveis</span><button type="button" class="product-add" data-add-product="bolsa" aria-label="Escolher a bolsa passeadora">Escolher a bolsa <b aria-hidden="true">+</b></button></div></div>
-          </article>
-          <article class="product-card reveal" data-shop-audience="people" data-product-id="bone">
-            <div class="product-stage stage-cap" aria-hidden="true"><span class="product-edition">GO PETS CLUB</span><div class="cap-art"><i></i><b>GO PETS</b><span></span></div><span class="stage-caption">BONÉ COM ABA LARANJA</span></div>
-            <div class="product-info"><span class="product-type">PARA VOCÊ · EDIÇÃO GO</span><h4>Boné de passeio</h4><p>Roxo, com um toque solar, para os dias que pedem rua e companhia.</p><div class="product-bottom"><span>Modelos da coleção</span><button type="button" class="product-add" data-add-product="bone" aria-label="Adicionar o boné de passeio à lista">Adicionar o boné <b aria-hidden="true">+</b></button></div></div>
-          </article>
-          <article class="product-card reveal" data-shop-audience="people" data-product-id="caneca">
-            <div class="product-stage stage-mug" aria-hidden="true"><span class="product-edition">PAUSA COM CARINHO</span><div class="mug-art"><i class="mug-handle"></i><i class="mug-body"><b>GO</b><strong>PETS</strong><small>AMOR EM CADA GOLE</small><em></em></i></div><span class="stage-caption">CANECAS DA CASA</span></div>
-            <div class="product-info"><span class="product-type">PARA VOCÊ · CERÂMICA</span><h4>Caneca focinho feliz</h4><p>Seu café ganha uma companhia extra nas manhãs mais tranquilas.</p><div class="product-bottom"><span>Confira os detalhes</span><button type="button" class="product-add" data-add-product="caneca" aria-label="Ver a caneca focinho feliz">Ver a caneca <b aria-hidden="true">+</b></button></div></div>
-          </article>
-          <article class="product-card reveal" data-shop-audience="pets" data-product-id="bandana">
-            <div class="product-stage stage-bandana" aria-hidden="true"><span class="product-edition">FEITO PARA ELES</span><div class="bandana-art"><i></i><b>GO</b><strong>PETS</strong><span></span></div><span class="stage-caption">BANDANA DUPLA FACE</span></div>
-            <div class="product-info"><span class="product-type">PARA SEU PET · P M G</span><h4>Bandana GO PETS</h4><p>Cor e personalidade no visual, com opções pensadas para diferentes portes.</p><div class="product-bottom"><span>Consulte tamanhos</span><button type="button" class="product-add" data-add-product="bandana" aria-label="Escolher a bandana GO PETS">Escolher bandana <b aria-hidden="true">+</b></button></div></div>
-          </article>
-          <article class="product-card reveal" data-shop-audience="pets" data-product-id="comedouro">
-            <div class="product-stage stage-bowl" aria-hidden="true"><span class="product-edition">HORA BOA</span><div class="bowl-art"><i></i><b>GO PETS</b><span></span></div><span class="stage-caption">PASSEIO &amp; PETISCO</span></div>
-            <div class="product-info"><span class="product-type">PARA SEU PET · PORTÁTIL</span><h4>Pote de passeio</h4><p>Um cantinho para a água ou o petisco quando a aventura pede pausa.</p><div class="product-bottom"><span>Veja como funciona</span><button type="button" class="product-add" data-add-product="comedouro" aria-label="Incluir o pote de passeio na lista">Incluir o pote <b aria-hidden="true">+</b></button></div></div>
-          </article>
-        </div>
-        <section class="walk-ritual reveal" aria-labelledby="walk-ritual-title">
-          <div class="walk-route-art" aria-hidden="true">
-            <span class="route-path"></span>
-            <span class="route-stop route-stop-one"><i></i></span>
-            <span class="route-stop route-stop-two"><i></i></span>
-            <span class="route-stop route-stop-three"><i></i></span>
-            <small class="route-word route-word-one">ÁGUA</small>
-            <small class="route-word route-word-two">ESSENCIAIS</small>
-            <small class="route-word route-word-three">PETISCO</small>
-          </div>
-          <div class="walk-ritual-copy">
-            <p class="eyebrow purple"><span></span> Rota de fim de tarde</p>
-            <h3 id="walk-ritual-title">Saída organizada,<br>passeio sem pressa.</h3>
-            <p>Escolha algumas peças da coleção e prepare uma lista para perguntar à equipe o que está disponível.</p>
-            <button class="button button-primary" type="button" id="shop-walk-list">Preparar minha lista</button>
-          </div>
-        </section>
-        <p class="shop-note">As peças são referências da coleção. Consulte cores, tamanhos, valores e disponibilidade antes de comprar.</p>
-      </div>
-    </section>
-
     <section class="services section" id="servicos" aria-labelledby="services-title">
       <div class="section-heading reveal">
         <div><p class="eyebrow purple"><span></span> O cuidado mora nos detalhes</p><h2 id="services-title">Bem-estar começa<br>nos pequenos gestos.</h2></div>
@@ -170,7 +93,7 @@
           <span class="service-tag">Curadoria da casa</span>
           <h3>Loja &amp; Mimos</h3>
           <p>Acessórios e escolhas para acompanhar os passeios, as fases e os momentos de descanso.</p>
-          <a class="text-button" href="#universo">Ver ideias para cada rotina</a>
+          <a class="text-button" href="loja.html">Visitar a lojinha GO PETS</a>
           <div class="card-bone" aria-hidden="true"></div>
         </article>
         <article class="service-card mint-card reveal">
@@ -267,26 +190,11 @@
     <div class="footer-main">
       <img src="assets/go-pets-selo.webp?v=20261207" alt="GO PETS Petshop" width="144" height="144">
       <p>Da primeira cheirada à última brincadeira: queremos fazer parte dos dias bons.</p>
-      <nav aria-label="Links do rodapé"><a href="#lojinha">Coleção</a><a href="#servicos">Cuidados</a><a href="#universo">Inspirações</a><a href="#duvidas">Ajuda</a></nav>
+      <nav aria-label="Links do rodapé"><a href="loja.html">Lojinha</a><a href="#servicos">Cuidados</a><a href="#universo">Inspirações</a><a href="#duvidas">Ajuda</a></nav>
       <button class="button button-primary js-open-booking" type="button">Conhecer horários</button>
     </div>
     <div class="footer-bottom"><span>© 2026 GO PETS</span><span>Feito com carinho para quem tem patas.</span></div>
   </footer>
-
-  <dialog class="shop-bag-dialog" id="shop-bag-dialog" aria-labelledby="shop-bag-title">
-    <div class="shop-bag-panel">
-      <form method="dialog"><button class="bag-close" aria-label="Fechar sacola">×</button></form>
-      <p class="eyebrow purple"><span></span> GO PETS GOODS</p>
-      <h2 id="shop-bag-title">Sua sacola.</h2>
-      <p class="bag-intro">Escolha as peças e prepare uma mensagem para consultar o que está disponível.</p>
-      <div class="bag-empty" id="shop-bag-empty">Sua sacola ainda está vazia.<br>Escolha um favorito para começar.</div>
-      <div class="bag-items" id="shop-bag-items"></div>
-      <label class="bag-summary-label" for="shop-order-summary">Resumo para compartilhar</label>
-      <textarea id="shop-order-summary" readonly rows="5" hidden></textarea>
-      <div class="bag-actions"><button class="button button-ghost" type="button" id="shop-bag-copy">Copiar lista</button><button class="button button-primary" type="button" id="shop-bag-share">Compartilhar</button></div>
-      <p class="bag-fineprint">A lista é um pedido de consulta e não confirma estoque nem finaliza a compra.</p>
-    </div>
-  </dialog>
 
   <dialog class="booking-dialog" id="booking-dialog">
     <form method="dialog" class="booking-card" id="booking-form">
@@ -313,7 +221,7 @@
     </form>
   </dialog>
 
-  <div class="toast" role="status" aria-live="polite">Aviso da GO PETS.</div>
+  <div class="toast" role="status" aria-live="polite">O GO Club está sendo preparado. Consulte nossa equipe para saber das novidades.</div>
   <script src="script.js"></script>
 </body>
 </html>
