@@ -1,5 +1,5 @@
 const $ = (selector) => document.querySelector(selector);
-const labels = {garrafa:"Garrafa térmica GO PETS",bolsa:"Ecobag passeadora GO PETS",caneca:"Caneca GO PETS",bandana:"Bandana GO PETS",pote:"Pote pet GO PETS",coleira:"Coleira e guia GO PETS",brinquedo:"Brinquedo de corda GO PETS",tapete:"Tapete de alimentação GO PETS","porta-petiscos":"Porta-petiscos GO PETS",tag:"Plaquinha GO PETS",camiseta:"Camiseta GO PETS",bone:"Boné GO PETS","duo-camiseta":"Camiseta Duo Travesso","gato-cosmico":"Moletom Gato Cósmico","adesivos-turma":"Kit de adesivos Turma Travessa","capinha-gato":"Capinha Gato Sorridente","ecobag-duo":"Ecobag Clube Travesso","bandana-travessura":"Bandana Pet Modo Travessura","pins-bigodes":"Pins metálicos Patas & Bigodes","poster-orbita":"Pôster Gatos Fora de Órbita","chaveiros-duo":"Chaveiro pelúcia Duo Bagunceiro","comedouro-duplo":"Estação Duo Alimentação GO PETS","garrafa-pingo":"Garrafa Pingo de Passeio GO PETS","caderneta-pet":"Caderneta Meu Pet GO PETS","bola-puxa-puxa":"Bola Puxa-Puxa GO PETS","caixa-boas-vindas":"Caixa Boas-vindas GO PETS"};
+const labels = {garrafa:"Garrafa térmica GO PETS",bolsa:"Ecobag passeadora GO PETS",caneca:"Caneca GO PETS",bandana:"Bandana GO PETS",pote:"Pote pet GO PETS",coleira:"Coleira e guia GO PETS",brinquedo:"Brinquedo de corda GO PETS",tapete:"Tapete de alimentação GO PETS","porta-petiscos":"Porta-petiscos GO PETS",tag:"Plaquinha GO PETS",camiseta:"Camiseta GO PETS",bone:"Boné GO PETS","duo-camiseta":"Camiseta Duo Travesso","gato-cosmico":"Moletom Gato Cósmico","adesivos-turma":"Kit de adesivos Turma Travessa","capinha-gato":"Capinha Gato Sorridente","ecobag-duo":"Ecobag Clube Travesso","bandana-travessura":"Bandana Pet Modo Travessura","pins-bigodes":"Pins metálicos Patas & Bigodes","poster-orbita":"Pôster Gatos Fora de Órbita","chaveiros-duo":"Chaveiro pelúcia Duo Bagunceiro","comedouro-duplo":"Estação Duo Alimentação GO PETS","garrafa-pingo":"Garrafa Pingo de Passeio GO PETS","caderneta-pet":"Caderneta Meu Pet GO PETS","bola-puxa-puxa":"Bola Puxa-Puxa GO PETS","caixa-boas-vindas":"Caixa Boas-vindas GO PETS","mochila-pet":"Mochila Trilha de Patas GO PETS","capa-banco-carro":"Capa Carona Feliz GO PETS","capa-chuva":"Capa de Chuva Chuva de Patas GO PETS","peitoral-neon":"Peitoral Noite Neon GO PETS","botinhas-pet":"Botinhas Patas de Chuva GO PETS","arranhador-modular":"Arranhador Casa em Camadas GO PETS","rede-janela":"Rede Janela VIP GO PETS","manta-reversivel":"Manta Dois Mundos GO PETS","tapete-lamber":"Tapete Flor de Petisco GO PETS","jardim-farejador":"Jardim Farejador GO PETS","tunel-loop":"Túnel Loop Felino GO PETS","toca-campestre":"Toca Acampamento GO PETS","necessaire-cuidados":"Estojo de Cuidados de Aventura GO PETS","cesto-brinquedos":"Cesto Desarruma Tudo GO PETS","luminaria-patinha":"Luz de Patinha GO PETS","deskmat-ronrom":"Desk Mat Ronrom Cósmico GO PETS","jaqueta-varsity":"Jaqueta Varsity GO PETS","meias-patadas":"Meias Passos Travessos GO PETS","capa-notebook":"Capa Botânica para Notebook GO PETS","cabide-casinha":"Casinha Deixa a Guia Aqui GO PETS"};
 const storageKey="go-pets-lista-interesse-v1";
 function restoreChosen(){try{const saved=JSON.parse(localStorage.getItem(storageKey)||"{}");return new Map(Object.entries(saved).filter(([id,q])=>Object.hasOwn(labels,id)&&Number.isInteger(q)&&q>0));}catch{return new Map();}}
 const chosen = restoreChosen();
@@ -25,6 +25,7 @@ render();
 const products=[...document.querySelectorAll(".store-product")];
 const dropCollection=$("#colecao-travessa");
 const routineCollection=$("#colecao-rotina");
+const atelierCollection=$("#colecao-atelier");
 const searchInput=$("#catalog-search"), resultCount=$("#catalog-result-count"), emptyState=$("#catalog-empty"), filterButtons=[...document.querySelectorAll("[data-filter]")];
 let activeFilter="todos";
 const normalizeText=value=>value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("pt-BR");
@@ -40,6 +41,7 @@ function filterCatalog(){
   });
   if(dropCollection)dropCollection.hidden=!products.some(card=>dropCollection.contains(card)&&!card.hidden);
   if(routineCollection)routineCollection.hidden=!products.some(card=>routineCollection.contains(card)&&!card.hidden);
+  if(atelierCollection)atelierCollection.hidden=!products.some(card=>atelierCollection.contains(card)&&!card.hidden);
   resultCount.textContent=`${visible} ${visible===1?"ideia encontrada":"ideias encontradas"}`;
   emptyState.hidden=visible!==0;
 }
