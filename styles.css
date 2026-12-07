@@ -161,3 +161,4 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
  .category-card,.category-art,.pet-tab{transition:none}
 }
 
+@media(min-width:761px){.world-top h2{font-size:clamp(2.7rem,4.8vw,4.55rem);max-width:900px}.world-top>div:first-child{max-width:900px;flex:1}.category-art{height:auto}}
