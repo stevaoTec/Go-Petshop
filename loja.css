@@ -122,3 +122,25 @@
 @media(max-width:370px){.product-grid{gap:10px}.store-product{grid-template-columns:minmax(114px,.8fr) minmax(0,1.2fr)}.product-photo{min-height:205px}.store-product-copy{padding:12px 9px 10px}.store-product h3{font-size:1rem}.store-product-copy>p{font-size:.68rem}.product-action>span{font-size:.56rem}.product-action button{font-size:.56rem;padding:0 8px}.filter-chip{padding-inline:10px;font-size:.7rem}.drop-heading{flex-direction:column}.drop-count{width:72px;height:72px;font-size:1.35rem}.store-endcap h2{font-size:2.3rem}}
 @media(prefers-reduced-motion:reduce){.store-product,.selection-button,.store-toast,.filter-chip,.product-action button{transition:none}.store-product:hover,.selection-button:hover{transform:none}}
 
+
+
+/* Nova linha de rotina: identidade GO PETS com verde-água como acento. */
+.routine-collection{margin-top:76px;padding:48px 28px 30px;border:1px solid #00bfa626;border-radius:28px;background:linear-gradient(145deg,#f1fffb 0%,#fffaf2 65%,#fff 100%)}
+.routine-collection[hidden]{display:none}
+.routine-heading{display:flex;align-items:center;justify-content:space-between;gap:28px;margin:0 0 25px}
+.routine-heading>div{max-width:710px}
+.routine-heading .eyebrow{margin:0 0 12px}
+.routine-heading h2{margin:0 0 11px;color:#351044;font-size:clamp(2.55rem,5vw,4.1rem);line-height:.94;letter-spacing:-.065em}
+.routine-heading h2 em{color:#00a98f;font-style:normal}
+.routine-heading>div>p:last-child{max-width:590px;margin:0;color:#65736f;font-size:.94rem;line-height:1.55}
+.routine-count{display:grid;place-content:center;flex:none;width:108px;height:108px;border:1px solid #00a98f38;border-radius:50%;background:#d7fff4;color:#4b0d6b;font-size:1.95rem;font-weight:950;line-height:.9;text-align:center;transform:rotate(-6deg)}
+.routine-count small{display:block;margin-top:7px;color:#54756c;font-size:.56rem;font-weight:850;letter-spacing:.08em;text-transform:uppercase}
+.routine-grid{gap:18px}
+.routine-grid .store-product{border-color:#d9eee8;box-shadow:0 7px 22px #0b69580b}
+.routine-grid .store-product:hover{border-color:#9bdcca;box-shadow:0 16px 32px #0b695817}
+.routine-grid .product-action button{background:#4b0d6b}
+.routine-grid .product-action button:hover{background:#00a98f}
+.photo-routine-bowls{background:#e8fff8}.photo-routine-bottle{background:#f7eff9}.photo-routine-journal{background:#fff7e6}.photo-routine-toy{background:#ecfbfb}.photo-routine-kit{background:#fff0dc}
+@media(max-width:760px){.routine-collection{margin-top:52px;padding:30px 16px 19px;border-radius:22px}.routine-heading{align-items:flex-start;gap:13px}.routine-heading h2{font-size:clamp(2.15rem,8.5vw,3.1rem)}.routine-heading>div>p:last-child{font-size:.86rem}.routine-count{width:78px;height:78px;font-size:1.42rem}.routine-count small{font-size:.45rem}.routine-grid{gap:14px}}
+@media(max-width:560px){.routine-collection{padding:25px 12px 14px}.routine-heading{flex-direction:column}.routine-heading h2{font-size:2.5rem}.routine-count{width:69px;height:69px;font-size:1.25rem}.routine-count small{font-size:.4rem}.routine-grid .product-photo img{padding:4px}}
+@media(max-width:370px){.routine-collection{padding-inline:9px}.routine-heading h2{font-size:2.2rem}.routine-grid .store-product{grid-template-columns:minmax(114px,.8fr) minmax(0,1.2fr)}}
