@@ -1,5 +1,5 @@
 const $ = (selector) => document.querySelector(selector);
-const labels = {garrafa:"Garrafa de passeio",bolsa:"Bolsa passeadora",caneca:"Caneca de todo dia",bandana:"Bandana pet",pote:"Pote para passeio",coleira:"Coleira e guia",brinquedo:"Brinquedo de corda",tapete:"Tapete de alimentação","porta-petiscos":"Porta-petiscos",tag:"Tag de identificação"};
+const labels = {garrafa:"Garrafa térmica GO PETS",bolsa:"Ecobag passeadora GO PETS",caneca:"Caneca GO PETS",bandana:"Bandana GO PETS",pote:"Pote pet GO PETS",coleira:"Coleira e guia GO PETS",brinquedo:"Brinquedo de corda GO PETS",tapete:"Tapete de alimentação GO PETS","porta-petiscos":"Porta-petiscos GO PETS",tag:"Plaquinha GO PETS",camiseta:"Camiseta GO PETS",bone:"Boné GO PETS"};
 const storageKey="go-pets-lista-interesse-v1";
 function restoreChosen(){try{const saved=JSON.parse(localStorage.getItem(storageKey)||"{}");return new Map(Object.entries(saved).filter(([id,q])=>Object.hasOwn(labels,id)&&Number.isInteger(q)&&q>0));}catch{return new Map();}}
 const chosen = restoreChosen();
@@ -25,12 +25,13 @@ render();
 const products=[...document.querySelectorAll(".store-product")];
 const searchInput=$("#catalog-search"), resultCount=$("#catalog-result-count"), emptyState=$("#catalog-empty"), filterButtons=[...document.querySelectorAll("[data-filter]")];
 let activeFilter="todos";
+const normalizeText=value=>value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("pt-BR");
 function filterCatalog(){
-  const query=(searchInput.value||"").trim().toLocaleLowerCase("pt-BR");
+  const query=normalizeText((searchInput.value||"").trim());
   let visible=0;
   products.forEach(card=>{
     const matchesCategory=activeFilter==="todos"||card.dataset.category.split(" ").includes(activeFilter);
-    const matchesQuery=!query||`${card.dataset.search} ${card.querySelector("h3").textContent}`.toLocaleLowerCase("pt-BR").includes(query);
+    const matchesQuery=!query||normalizeText(`${card.dataset.search} ${card.querySelector("h3").textContent}`).includes(query);
     const show=matchesCategory&&matchesQuery;
     card.hidden=!show;
     if(show)visible+=1;
