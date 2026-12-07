@@ -1,5 +1,5 @@
 const $ = (selector) => document.querySelector(selector);
-const labels = {garrafa:"Garrafa de passeio",bolsa:"Bolsa passeadora",caneca:"Caneca GO PETS",bandana:"Bandana pet",pote:"Pote para passeio",coleira:"Coleira e guia"};
+const labels = {garrafa:"Garrafa de passeio",bolsa:"Bolsa passeadora",caneca:"Caneca de todo dia",bandana:"Bandana pet",pote:"Pote para passeio",coleira:"Coleira e guia",brinquedo:"Brinquedo de corda",tapete:"Tapete de alimentação","porta-petiscos":"Porta-petiscos",tag:"Tag de identificação"};
 const storageKey="go-pets-lista-interesse-v1";
 function restoreChosen(){try{const saved=JSON.parse(localStorage.getItem(storageKey)||"{}");return new Map(Object.entries(saved).filter(([id,q])=>Object.hasOwn(labels,id)&&Number.isInteger(q)&&q>0));}catch{return new Map();}}
 const chosen = restoreChosen();
@@ -21,3 +21,32 @@ menuButton.addEventListener("click",()=>{const opened=menuButton.getAttribute("a
 mobileMenu.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeMenu));
 
 render();
+
+const products=[...document.querySelectorAll(".store-product")];
+const searchInput=$("#catalog-search"), resultCount=$("#catalog-result-count"), emptyState=$("#catalog-empty"), filterButtons=[...document.querySelectorAll("[data-filter]")];
+let activeFilter="todos";
+function filterCatalog(){
+  const query=(searchInput.value||"").trim().toLocaleLowerCase("pt-BR");
+  let visible=0;
+  products.forEach(card=>{
+    const matchesCategory=activeFilter==="todos"||card.dataset.category.split(" ").includes(activeFilter);
+    const matchesQuery=!query||`${card.dataset.search} ${card.querySelector("h3").textContent}`.toLocaleLowerCase("pt-BR").includes(query);
+    const show=matchesCategory&&matchesQuery;
+    card.hidden=!show;
+    if(show)visible+=1;
+  });
+  resultCount.textContent=`${visible} ${visible===1?"ideia encontrada":"ideias encontradas"}`;
+  emptyState.hidden=visible!==0;
+}
+filterButtons.forEach(button=>button.addEventListener("click",()=>{
+  activeFilter=button.dataset.filter;
+  filterButtons.forEach(item=>item.setAttribute("aria-pressed",String(item===button)));
+  filterCatalog();
+}));
+searchInput.addEventListener("input",filterCatalog);
+document.addEventListener("keydown",event=>{
+  if(event.key==="/"&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){
+    event.preventDefault();searchInput.focus();
+  }
+});
+filterCatalog();
