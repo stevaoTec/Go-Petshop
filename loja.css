@@ -9,8 +9,9 @@
 .store-hero h1 em{color:#ffad35;font-style:normal}
 .store-hero-copy>p:not(.eyebrow){max-width:520px;color:#e7dce9;font-size:1.04rem;line-height:1.6;margin:0 0 27px}
 .store-hero .button{display:inline-flex;align-items:center;gap:10px}
-.store-hero .button span,.store-endcap .button span{font-size:1rem;transition:transform .2s}
-.store-hero .button:hover span,.store-endcap .button:hover span{transform:translate(2px,-2px)}
+.store-hero .button svg,.store-endcap .button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.store-hero .button:hover svg{transform:translateY(2px)}
+.store-endcap .button:hover svg{transform:translate(2px,-2px)}
 .store-hero-mark{position:relative;min-height:310px;display:grid;place-items:center}
 .hero-brand-card{position:relative;z-index:1;width:min(100%,420px);padding:27px 34px 24px;border-radius:24px;background:#fffaf5;color:var(--plum);box-shadow:15px 16px 0 #f58212;transform:rotate(2deg)}
 .hero-brand-card:before{content:"";position:absolute;left:20px;top:20px;width:8px;height:8px;border-radius:50%;background:var(--orange)}
@@ -40,7 +41,7 @@
 .catalog-search svg{width:17px;height:17px;flex:none;fill:none;stroke:#766a7d;stroke-width:1.7;stroke-linecap:round}
 .catalog-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:.77rem}
 .catalog-search input::placeholder{color:#938898}
-.catalog-search kbd{display:grid;place-items:center;width:21px;height:22px;border:1px solid #e9e2eb;border-radius:5px;color:#9a8e9e;font:700 .67rem inherit}
+.catalog-search kbd{display:grid;place-items:center;width:21px;height:22px;border:1px solid #e9e2eb;border-radius:5px;color:#9a8e9e;font-family:inherit;font-size:.67rem;font-weight:700}
 .catalog-result-count{margin:0 0 17px;color:#85798a;font-size:.74rem;font-weight:750}
 .product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .store-product{min-width:0;overflow:hidden;border:1px solid #ece5ed;border-radius:20px;background:white;box-shadow:0 6px 22px #35114f09;transition:transform .24s,border-color .24s,box-shadow .24s}
